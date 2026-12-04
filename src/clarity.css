@@ -1,0 +1,229 @@
+.status-pill.unhealthy{background:#fce9de;color:#a6532c}.status-pill.very-unhealthy{background:#f8e0e3;color:#a83f4b}.status-pill.hazardous{background:#eee4f7;color:#74429a}.bar-fill.very-unhealthy{background:#bf7074}.bar-fill.hazardous{background:#8856aa}.region-status.very-unhealthy{color:#a83f4b}.region-status.hazardous{color:#74429a}.bar-wrap{grid-template-columns:38px 1fr 28px}.bar-caption{white-space:nowrap}.region-pm{gap:5px}.region-pm em{font:500 9px 'DM Sans';font-style:normal;margin-left:4px;color:#6e796e}.region-pm.good{color:#477d55}.region-pm.moderate{color:#a47720}.region-pm.unhealthy{color:#a6532c}.region-pm.hazardous{color:#74429a}.pm-status-dot{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#9aa198}.region-pm.good .pm-status-dot{background:#59a36c}.region-pm.moderate .pm-status-dot{background:#d0a343}.region-pm.unhealthy .pm-status-dot{background:#d47c47}.region-pm.hazardous .pm-status-dot{background:#bf555f}.region-pm.muted .pm-status-dot{background:#a7ada5}@media(max-width:760px){.region-row{grid-template-columns:105px minmax(0,1fr) 116px}.region-pm em{font-size:8px}}@media(max-width:480px){.region-row{grid-template-columns:70px minmax(0,1fr) 90px}.bar-wrap{grid-template-columns:34px minmax(0,1fr) 22px;gap:4px}.bar-caption{font-size:7px}.region-pm{gap:3px}.region-pm small{font-size:7px}.region-pm em{display:none}.legend{flex-wrap:wrap;gap:9px 14px}}
+
+/* Improve text contrast and make the gym list easier to scan. */
+:root{--ink:#17231b;--muted:#59665c;--line:#d9e0d7;color:#17231b;background:#f7f8f5}
+.topbar{border-color:#d9e0d7}
+.brand{color:#17231b}
+.brand-sg{color:#34734c}
+.top-meta,.intro-copy,.conditions,.section-heading p,.metric-label,.metric-foot,.timestamps,.gym-footnote,.gym-capacity span{color:#59665c}
+.eyebrow{color:#456b50}
+.intro h1{color:#172b1e}
+.intro h1 span{color:#39744c}
+.summary-card,.region-list,.info-card,.gym-card{border-color:#d9e0d7;box-shadow:0 2px 8px #1f352408}
+.psi-card{background:#edf5ee;border-color:#d5e5d7}
+.metric-value,.gym-capacity{color:#1a3021}
+.metric-unit,.region-pm small{color:#59665c}
+.gym-source,.gym-official-link,.info-card a,footer a{color:#28643f}
+.gym-filters{display:flex;align-items:center;gap:10px;margin:0 0 14px;color:#26382b;font-size:12px;font-weight:600}
+.gym-filters select{min-width:210px;min-height:40px;padding:8px 36px 8px 12px;border:1px solid #aab8ab;border-radius:8px;background:#fff;color:#1d3022;font:600 12px 'DM Sans',sans-serif;cursor:pointer}
+.gym-filters select:focus-visible{outline:3px solid #a9d3b3;outline-offset:2px;border-color:#28643f}
+.gym-filter-count{color:#59665c;font-size:11px;font-weight:500}
+.gym-empty{margin:0;padding:18px;border:1px dashed #aab8ab;border-radius:9px;color:#46564a;background:#fff;font-size:13px}
+.gym-error{background:#fff1ef;border-color:#e9b8b2;color:#793c34}
+.gym-notice{background:#fff7e7;border-color:#e6d4a9;color:#6f541b}
+.status-pill.good{background:#dcefe0;color:#205d35}.status-pill.moderate{background:#fff0c9;color:#775400}.status-pill.unhealthy{background:#ffe1d1;color:#8f3d1d}.status-pill.very-unhealthy,.status-pill.danger{background:#f8dce0;color:#8c2837}.status-pill.hazardous{background:#eadcf5;color:#5d307f}
+.gym-state{color:#205d35;background:#dcefe0}.gym-state.moderate{color:#775400;background:#fff0c9}.gym-state.busy{color:#8f302d;background:#f8dfdc}.gym-state.closed,.gym-state.unknown{color:#4d5750;background:#e7ebe7}
+.region-status{color:#28643f}.region-status.moderate{color:#775400}.region-status.unhealthy{color:#8f3d1d}.region-status.danger,.region-status.very-unhealthy{color:#8c2837}.region-status.hazardous{color:#5d307f}.region-status.muted{color:#59665c}
+@media(max-width:480px){.gym-filters{align-items:flex-start;flex-direction:column;gap:6px}.gym-filters select{width:100%}}
+.gym-filters input[type="search"]{min-width:240px;min-height:40px;padding:8px 12px;border:1px solid #aab8ab;border-radius:8px;background:#fff;color:#1d3022;font:500 12px 'DM Sans',sans-serif}
+.gym-filters input[type="search"]::placeholder{color:#69776c;opacity:1}
+.gym-filters input[type="search"]:focus-visible{outline:3px solid #a9d3b3;outline-offset:2px;border-color:#28643f}
+@media(max-width:480px){.gym-filters input[type="search"]{width:100%;min-width:0}}
+
+/* Separate the two air-quality scales into clearly labeled columns. */
+.region-columns,.region-row{display:grid;grid-template-columns:130px minmax(0,1.25fr) minmax(190px,.85fr);align-items:center;gap:16px;padding:10px 18px}
+.region-columns{min-height:48px;background:#eef3ee;border-bottom:1px solid #d9e0d7;color:#35483a;font-size:11px;font-weight:700}
+.region-columns>span:last-child{padding-left:14px;border-left:1px solid #cbd6cc}
+.region-columns small{display:block;margin-top:2px;color:#59665c;font-size:9px;font-weight:500}
+.region-row{min-height:66px;padding-top:9px;padding-bottom:9px}
+.psi-cell{display:grid;grid-template-columns:minmax(0,1fr) 112px;align-items:center;gap:12px;min-width:0}
+.psi-cell .bar-wrap{display:grid;grid-template-columns:minmax(0,1fr) 32px;gap:10px;min-width:0}
+.psi-cell .bar-track{height:8px;background:#e8ede8}
+.psi-cell .bar-value{font-size:12px;font-weight:700;color:#26382b}
+.psi-cell .region-status{justify-self:start;white-space:nowrap}
+.region-pm{min-height:42px;padding:7px 12px!important;border:1px solid #cbd8e8!important;border-left:4px solid #5b81a1!important;border-radius:8px;background:#f1f5f9;color:#284964!important;align-items:center;font-size:14px;font-weight:700}
+.region-pm small{display:none}
+.region-pm em{margin-left:auto;color:#284964!important;font-size:10px;font-weight:600;white-space:nowrap}
+.region-pm.good{background:#edf6ef;border-color:#c8ddcd!important;border-left-color:#37804f!important;color:#245b34!important}
+.region-pm.moderate{background:#fff7e5;border-color:#ead8aa!important;border-left-color:#a77613!important;color:#70520d!important}
+.region-pm.unhealthy{background:#fff0e8;border-color:#e8c4b1!important;border-left-color:#a85027!important;color:#833817!important}
+.region-pm.hazardous{background:#f7edf1;border-color:#e2c2cc!important;border-left-color:#9b344e!important;color:#76263b!important}
+.region-pm.good em{color:#245b34!important}.region-pm.moderate em{color:#70520d!important}.region-pm.unhealthy em{color:#833817!important}.region-pm.hazardous em{color:#76263b!important}
+.air-quality-legend{display:grid;gap:10px;margin-top:12px;padding:13px 15px;border:1px solid #d9e0d7;border-radius:9px;background:#fff}
+.legend-group{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;color:#35483a;font-size:10px}
+.legend-group strong{min-width:150px;color:#26382b;font-size:10px}
+.legend-group>span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.legend-group small{color:#59665c;font-size:9px}
+.legend-swatch{width:9px;height:9px;border-radius:50%;background:#37804f}
+.legend-swatch.moderate{background:#a77613}.legend-swatch.unhealthy{background:#a85027}.legend-swatch.very-unhealthy{background:#963b48}.legend-swatch.hazardous{background:#74429a}
+@media(max-width:760px){.region-columns,.region-row{grid-template-columns:86px minmax(0,1.2fr) minmax(140px,.9fr);gap:9px;padding-left:12px;padding-right:12px}.psi-cell{grid-template-columns:1fr;gap:4px}.psi-cell .region-status{font-size:9px}.region-pm{padding:6px 8px!important;gap:5px;font-size:12px}.region-pm em{font-size:9px}.legend-group{gap:8px 12px}.legend-group strong{flex-basis:100%}}
+@media(max-width:480px){.region-columns,.region-row{grid-template-columns:59px minmax(0,1fr) 105px;gap:6px;padding-left:8px;padding-right:8px}.region-columns{font-size:9px}.region-columns small{font-size:8px}.region-row{min-height:66px}.region-name{font-size:9px;gap:5px}.region-marker{width:6px;height:6px;flex-basis:6px}.psi-cell .bar-wrap{grid-template-columns:minmax(0,1fr) 23px;gap:5px}.psi-cell .bar-track{height:7px}.psi-cell .bar-value{font-size:10px}.psi-cell .region-status{font-size:8px;gap:4px}.region-pm{min-height:38px;padding:5px 6px!important;font-size:11px;gap:4px}.region-pm em{font-size:8px}.air-quality-legend{padding:11px;gap:12px}.legend-group{gap:7px 10px;font-size:9px}.legend-group>span{gap:4px}.legend-group small{font-size:8px}}
+.psi-cell .region-status{display:flex}
+.snapshot-guidance{display:inline-flex;align-items:center;gap:4px;color:#28643f;font-size:10px;font-weight:700;text-decoration:none;white-space:nowrap}.snapshot-guidance:hover{text-decoration:underline}.snapshot-guidance:focus-visible{outline:2px solid #28643f;outline-offset:3px;border-radius:2px}
+.air-refresh-note{margin-top:7px!important;color:#46564a!important;font-weight:600}
+
+/* Mobile layouts: give each reading room and keep the regional metrics labeled. */
+@media(max-width:600px){
+  .shell{padding:0 16px}
+  .topbar{height:auto;min-height:64px;gap:12px}
+  .top-meta{gap:6px;font-size:10px}
+  .intro{padding:34px 0 22px}
+  .intro h1{font-size:clamp(42px,12vw,50px);letter-spacing:-2.8px}
+  .intro-copy{font-size:14px;line-height:1.5}
+  .conditions{align-items:flex-start;font-size:10px;line-height:1.5}
+  .summary-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .summary-card{min-height:0;padding:16px}
+  .status-card{grid-column:auto}
+  .metric-label{font-size:9px}
+  .metric-value{margin-top:12px;font-size:36px}
+  .metric-foot{font-size:10px}
+  .region-section{margin-top:32px}
+  .region-columns{display:none}
+  .region-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"name name" "psi pm";gap:9px;padding:12px;border-bottom:1px solid #d9e0d7}
+  .region-name{grid-area:name;padding-bottom:8px;border-bottom:1px solid #e3e9e3;font-size:12px}
+  .region-marker{flex:0 0 8px}
+  .psi-cell{grid-area:psi;grid-template-columns:minmax(0,1fr);align-content:start;gap:7px;padding:9px;border:1px solid #d9e0d7;border-radius:8px;background:#f7faf7}
+  .psi-cell::before{content:"24-hour PSI";color:#35483a;font-size:10px;font-weight:700}
+  .psi-cell .bar-wrap{grid-template-columns:minmax(0,1fr) 28px;gap:6px}
+  .psi-cell .bar-value{font-size:11px}
+  .psi-cell .region-status{font-size:9px}
+  .region-pm{grid-area:pm;display:grid;grid-template-columns:10px minmax(0,1fr);align-content:start;column-gap:6px;row-gap:7px;min-height:0;padding:9px!important;border:1px solid #cbd8e8!important;border-left:4px solid #5b81a1!important;border-radius:8px!important}
+  .region-pm::before{content:"1-hour PM2.5";grid-column:1/-1;color:#35483a;font:700 10px 'DM Sans',sans-serif}
+  .region-pm .pm-status-dot{grid-row:2;grid-column:1}
+  .region-pm>span:nth-of-type(2){grid-row:2;grid-column:2;font-size:13px}
+  .region-pm em{grid-row:3;grid-column:2;margin:0;font-size:9px;white-space:normal}
+  .air-quality-legend{padding:12px}
+  .legend-group{align-items:flex-start;gap:8px 12px}
+  .legend-group strong{flex-basis:100%;min-width:0}
+  .timestamps{align-items:flex-start;flex-direction:column;gap:7px;padding:12px 2px;font-size:10px}
+  .timestamps .page-refreshed{display:flex;margin-left:0}
+  .gym-section{margin-top:30px;padding-top:22px}
+  .gym-heading{gap:10px}
+  .gym-heading .section-heading p{max-width:44ch;line-height:1.5}
+  .gym-source{font-size:10px}
+  .gym-filters{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+  .gym-filters input[type="search"],.gym-filters select{width:100%;min-width:0}
+  .gym-filter-count{margin-top:1px}
+  .gym-grid{grid-template-columns:minmax(0,1fr);gap:8px}
+  .gym-card{min-height:0;padding:14px}
+  .gym-card h3{min-height:0;font-size:13px}
+  .gym-capacity span{display:inline-block;margin-left:7px!important}
+  .gym-footnote{font-size:10px;line-height:1.5}
+  .info-grid{grid-template-columns:minmax(0,1fr);gap:9px;margin-top:20px}
+  .info-card{padding:14px}
+  footer{align-items:flex-start;flex-direction:column;gap:9px;padding:22px 0}
+}
+@media(max-width:380px){
+  .shell{padding:0 12px}
+  .top-meta{font-size:9px}
+  .brand{font-size:15px}
+  .brand-icon{width:26px;height:26px}
+  .intro h1{font-size:42px}
+  .summary-card{padding:14px}
+  .metric-value{font-size:33px}
+  .status-pill{font-size:9px;padding:4px 6px}
+  .region-row{padding:9px;gap:7px}
+  .psi-cell,.region-pm{padding:7px!important}
+  .legend-group{gap:7px 9px;font-size:9px}
+  .gym-capacity{font-size:17px}
+}
+
+/* Prevent narrow mobile viewports from expanding the page sideways. */
+html,body,#root{width:100%;max-width:100%;overflow-x:clip}
+body{min-width:0}
+.shell{width:100%;max-width:1120px;min-width:0}
+.shell>*{max-width:100%;min-width:0}
+.topbar>*,.section-heading>*,.summary-card>*,.metric-foot>*,.gym-filters>*,.gym-footnote>*,.info-card>*{min-width:0}
+.summary-grid,.region-section,.gym-section,.region-list,.gym-grid,.gym-card,.info-grid,.info-card{min-width:0;max-width:100%}
+.intro-copy,.section-heading p,.status-card p,.info-card p,.gym-card h3,.gym-footnote,.gym-error,.gym-notice,.timestamps span,.metric-foot>span{overflow-wrap:anywhere}
+@media(max-width:600px){
+  .topbar{width:100%;flex-wrap:wrap;justify-content:space-between;padding:8px 0}
+  .top-meta{max-width:100%;min-width:0;flex-wrap:wrap}
+  .metric-foot{gap:8px;flex-wrap:wrap}
+  .status-card .metric-foot{align-items:flex-start}
+  .snapshot-guidance{white-space:normal}
+  .region-list{overflow:hidden}
+  .region-row>*{min-width:0;max-width:100%}
+  .region-pm em,.psi-cell .region-status{overflow-wrap:anywhere}
+  .gym-filters input[type="search"],.gym-filters select{max-width:100%}
+  .gym-filter-count{white-space:normal}
+}
+
+.nav-actions{display:flex;align-items:center;gap:12px}
+.theme-toggle{display:grid;place-items:center;width:40px;height:40px;flex:0 0 40px;border:1px solid #aab8ab;border-radius:10px;background:#fff;color:#26382b;cursor:pointer;transition:background-color .18s ease,border-color .18s ease,color .18s ease}
+.theme-toggle:hover{background:#edf5ee;border-color:#71947a}
+.theme-toggle:focus-visible{outline:3px solid #a9d3b3;outline-offset:2px}
+@media(max-width:600px){.topbar{flex-wrap:nowrap}.nav-actions{gap:8px}.theme-toggle{width:40px;height:40px;flex-basis:40px}}
+
+:root[data-theme="dark"]{color-scheme:dark;color:#e4ece5;background:#101612;--ink:#e4ece5;--muted:#b1beb4;--line:#334238;--green:#73b487;--green-light:#1e3024;--blue:#9ab9d0}
+:root[data-theme="dark"] body{background:#101612;color:#e4ece5}
+:root[data-theme="dark"] .topbar{border-color:#334238}
+:root[data-theme="dark"] .brand,:root[data-theme="dark"] .top-meta{color:#d2ddd4}
+:root[data-theme="dark"] .brand-sg{color:#8bc49a}
+:root[data-theme="dark"] .brand-icon{background:#36754d}
+:root[data-theme="dark"] .live-dot{background:#79c98b;box-shadow:0 0 0 3px #24412d}
+:root[data-theme="dark"] .meta-divider{color:#627167}
+:root[data-theme="dark"] .theme-toggle{border-color:#526458;background:#1b261f;color:#e4ece5}
+:root[data-theme="dark"] .theme-toggle:hover{border-color:#8ca897;background:#25352b}
+:root[data-theme="dark"] .intro h1{color:#e5eee6}
+:root[data-theme="dark"] .intro h1 span{color:#8ec79a}
+:root[data-theme="dark"] .eyebrow{color:#9dc5a5}
+:root[data-theme="dark"] .eyebrow-line{background:#729a7b}
+:root[data-theme="dark"] .intro-copy,:root[data-theme="dark"] .conditions,:root[data-theme="dark"] .section-heading p{color:#b7c3b9}
+:root[data-theme="dark"] .conditions svg{color:#9ac7a2}
+:root[data-theme="dark"] .summary-card,:root[data-theme="dark"] .region-list,:root[data-theme="dark"] .info-card,:root[data-theme="dark"] .gym-card,:root[data-theme="dark"] .air-quality-legend{background:#17211b;border-color:#334238;box-shadow:0 2px 8px #00000030}
+:root[data-theme="dark"] .psi-card{background:#1b2b20;border-color:#3b5742}
+:root[data-theme="dark"] .metric-label{color:#b6c4b8}
+:root[data-theme="dark"] .metric-value,:root[data-theme="dark"] .snapshot-title,:root[data-theme="dark"] .gym-capacity,:root[data-theme="dark"] .gym-card h3{color:#edf4ee}
+:root[data-theme="dark"] .metric-unit,:root[data-theme="dark"] .metric-foot,:root[data-theme="dark"] .timestamps,:root[data-theme="dark"] .gym-footnote,:root[data-theme="dark"] .gym-capacity span{color:#b5c1b7}
+:root[data-theme="dark"] .metric-foot{border-color:#344238}
+:root[data-theme="dark"] .metric-icon{background:#263b2c;color:#9bd0a6}
+:root[data-theme="dark"] .metric-icon.blue{background:#263542;color:#9ab9d0}
+:root[data-theme="dark"] .snapshot-icon{background:#26352a;color:#a8c8ad}
+:root[data-theme="dark"] .status-card p,:root[data-theme="dark"] .info-card p{color:#bdc8bf}
+:root[data-theme="dark"] .info-card p strong{color:#e4ece5}
+:root[data-theme="dark"] .info-icon{background:#26392b;color:#a2cdaa}
+:root[data-theme="dark"] .info-icon.warm{background:#3c3322;color:#e1c382}
+:root[data-theme="dark"] .region-columns{background:#202d24;border-color:#3a493d;color:#e0e9e2}
+:root[data-theme="dark"] .region-columns small{color:#b5c1b7}
+:root[data-theme="dark"] .region-row{border-color:#334238}
+:root[data-theme="dark"] .region-name,:root[data-theme="dark"] .region-columns>span:last-child{color:#e0e9e2}
+:root[data-theme="dark"] .bar-track{background:#303b33}
+:root[data-theme="dark"] .bar-value,:root[data-theme="dark"] .psi-cell .bar-value{color:#e0e9e2}
+:root[data-theme="dark"] .region-status{color:#8bc49a}
+:root[data-theme="dark"] .region-status.moderate{color:#e5c26c}
+:root[data-theme="dark"] .region-status.unhealthy{color:#f0a477}
+:root[data-theme="dark"] .region-status.danger,:root[data-theme="dark"] .region-status.very-unhealthy{color:#f08d9a}
+:root[data-theme="dark"] .region-status.hazardous{color:#c4a0e3}
+:root[data-theme="dark"] .region-pm{background:#202b34;color:#c3d9e8!important;border-color:#405261!important;border-left-color:#82a9c4!important}
+:root[data-theme="dark"] .region-pm::before{color:#dce6de}
+:root[data-theme="dark"] .region-pm.good{background:#203126;color:#a9d5b0!important;border-color:#3d5a43!important;border-left-color:#75b383!important}
+:root[data-theme="dark"] .region-pm.moderate{background:#352d1c;color:#f0d38c!important;border-color:#665735!important;border-left-color:#d8b65c!important}
+:root[data-theme="dark"] .region-pm.unhealthy{background:#39271f;color:#f0b08c!important;border-color:#704b38!important;border-left-color:#e69768!important}
+:root[data-theme="dark"] .region-pm.hazardous{background:#38242b;color:#efadbd!important;border-color:#704452!important;border-left-color:#dc8299!important}
+:root[data-theme="dark"] .region-pm.good em{color:#a9d5b0!important}:root[data-theme="dark"] .region-pm.moderate em{color:#f0d38c!important}:root[data-theme="dark"] .region-pm.unhealthy em{color:#f0b08c!important}:root[data-theme="dark"] .region-pm.hazardous em{color:#efadbd!important}
+:root[data-theme="dark"] .psi-cell{background:#1b2820;border-color:#39483d}
+:root[data-theme="dark"] .psi-cell::before{color:#e0e9e2}
+:root[data-theme="dark"] .air-quality-legend{border-color:#334238}
+:root[data-theme="dark"] .legend-group,:root[data-theme="dark"] .legend-group strong{color:#e0e9e2}
+:root[data-theme="dark"] .legend-group small{color:#bac6bc}
+:root[data-theme="dark"] .stale{color:#edc577}
+:root[data-theme="dark"] .gym-source,:root[data-theme="dark"] .gym-official-link,:root[data-theme="dark"] .info-card a,:root[data-theme="dark"] footer a,:root[data-theme="dark"] .snapshot-guidance{color:#9bd3a6}
+:root[data-theme="dark"] .gym-filters{color:#e2ebe3}
+:root[data-theme="dark"] .gym-filters input[type="search"],:root[data-theme="dark"] .gym-filters select{background:#1b261f;border-color:#536458;color:#edf4ee;color-scheme:dark}
+:root[data-theme="dark"] .gym-filters input[type="search"]::placeholder{color:#aab8ad}
+:root[data-theme="dark"] .gym-filters select:focus-visible,:root[data-theme="dark"] .gym-filters input[type="search"]:focus-visible{outline-color:#79b989;border-color:#9acda4}
+:root[data-theme="dark"] .gym-filter-count{color:#bdc9bf}
+:root[data-theme="dark"] .gym-state{background:#243b2a;color:#a9d8b1}
+:root[data-theme="dark"] .gym-state.moderate{background:#3b321d;color:#f0d38c}
+:root[data-theme="dark"] .gym-state.busy{background:#422925;color:#f2a49c}
+:root[data-theme="dark"] .gym-state.closed,:root[data-theme="dark"] .gym-state.unknown{background:#303a33;color:#d0d9d2}
+:root[data-theme="dark"] .gym-error{background:#3a2220;border-color:#70413b;color:#f0b2a8}
+:root[data-theme="dark"] .gym-notice{background:#382f1c;border-color:#67562e;color:#efd894}
+:root[data-theme="dark"] .gym-empty{background:#17211b;border-color:#526257;color:#d4dfd6}
+:root[data-theme="dark"] .error-banner{background:#3a2220;border-color:#70413b;color:#f0b2a8}
+:root[data-theme="dark"] .error-banner button{color:#f0b2a8}
+:root[data-theme="dark"] .gym-loading span,:root[data-theme="dark"] .skeleton{background:linear-gradient(90deg,#26332a,#344239,#26332a);background-size:200% 100%}
+:root[data-theme="dark"] footer{color:#b1beb4}
+@media(max-width:600px){.topbar{flex-wrap:wrap}.nav-actions{max-width:100%;min-width:0}.top-meta{min-width:0}}
+:root[data-theme="dark"] .status-pill.good{background:#23432b;color:#b4e2bb}:root[data-theme="dark"] .status-pill.moderate{background:#463919;color:#f0d88c}:root[data-theme="dark"] .status-pill.unhealthy{background:#492d21;color:#f2b08a}:root[data-theme="dark"] .status-pill.very-unhealthy,:root[data-theme="dark"] .status-pill.danger{background:#48242d;color:#f0a3af}:root[data-theme="dark"] .status-pill.hazardous{background:#392847;color:#d4b6ed}:root[data-theme="dark"] .status-pill.muted{background:#303a33;color:#d0d9d2}

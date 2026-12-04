@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "fitcheck-sg",
+  "main": "cloudflare/worker.ts",
+  "compatibility_date": "2026-10-23",
+  "compatibility_flags": ["nodejs_compat"],
+  "browser": { "binding": "BROWSER" },
+  "secrets": {
+    "required": ["TELEGRAM_BOT_TOKEN", "TELEGRAM_WEBHOOK_SECRET"]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "ALERTS_KV",
+      "id": "28c35c5a08794718a20d2980242e4893"
+    }
+  ],
+  "triggers": { "crons": ["10 * * * *", "*/15 23,0-13 * * *", "0 14 * * *"] },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/telegram/*"],
+    "not_found_handling": "single-page-application"
+  },
+  "observability": { "enabled": true }
+}

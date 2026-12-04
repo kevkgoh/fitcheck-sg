@@ -1,0 +1,95 @@
+
+--- 2026-10-23T07:47:59.540Z debug
+🪵  Writing logs to "C:\Users\kgoh0\Desktop\fitchecksg\.wrangler-config\.wrangler\logs\wrangler-2026-10-23_07-47-59_324.log"
+---
+
+--- 2026-10-23T07:47:59.540Z debug
+.env file not found at "C:\Users\kgoh0\Desktop\fitchecksg\.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-10-23T07:47:59.568Z log
+
+ ⛅️ wrangler 4.152.0
+────────────────────
+---
+
+--- 2026-10-23T07:47:59.571Z log
+
+Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+---
+
+--- 2026-10-23T07:47:59.591Z debug
+setting config
+---
+
+--- 2026-10-23T07:47:59.591Z debug
+Updating config... undefined undefined
+---
+
+--- 2026-10-23T07:47:59.612Z debug
+Metrics dispatcher: Posting data {"deviceId":"274b305f-eb38-4b1b-97b9-4e7893fa00ba","event":"wrangler command started","timestamp":1792741679611,"properties":{"amplitude_session_id":1792741679570,"amplitude_event_id":0,"wranglerVersion":"4.152.0","wranglerMajorVersion":4,"wranglerMinorVersion":152,"wranglerPatchVersion":0,"osPlatform":"Windows","osVersion":"Windows 11 Home","nodeVersion":22,"packageManager":"npm","isFirstUsage":false,"configFileType":"none","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":false,"hasAssets":false,"agent":"codex","argsUsed":[],"argsCombination":"","sanitizedCommand":"dev","sanitizedArgs":{},"currentAgentSkillsInstalled":false}}
+---
+
+--- 2026-10-23T07:47:59.617Z debug
+Metrics dispatcher: Failed to send request: fetch failed
+---
+
+--- 2026-10-23T07:47:59.634Z debug
+local dev variables file not found at ".dev.vars". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-10-23T07:47:59.635Z log
+Using secrets defined in .env
+---
+
+--- 2026-10-23T07:47:59.635Z debug
+.env file not found at "C:\Users\kgoh0\Desktop\fitchecksg\.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2026-10-23T07:47:59.637Z log
+Your Worker has access to the following bindings:
+---
+
+--- 2026-10-23T07:47:59.637Z log
+Binding                                       Resource                  Mode
+---
+
+--- 2026-10-23T07:47:59.637Z log
+env.ASSETS                                    Assets                    local
+---
+
+--- 2026-10-23T07:47:59.637Z log
+env.TELEGRAM_BOT_TOKEN ("(hidden)")           Environment Variable      local
+---
+
+--- 2026-10-23T07:47:59.637Z log
+env.DATA_GOV_SG_API_KEY ("(hidden)")          Environment Variable      local
+---
+
+--- 2026-10-23T07:47:59.637Z log
+env.PORT ("(hidden)")                         Environment Variable      local
+---
+
+--- 2026-10-23T07:47:59.638Z log
+env.TELEGRAM_WEBHOOK_SECRET ("(hidden)")      Environment Variable      local
+---
+
+--- 2026-10-23T07:47:59.638Z log
+env.CLOUDFLARE_WORKER_URL ("(hidden)")        Environment Variable      local
+---
+
+--- 2026-10-23T07:47:59.638Z log
+
+---
+
+--- 2026-10-23T07:47:59.877Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2026-10-23T07:47:59.877Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2026-10-23T07:47:59.881Z log
+⎔ Starting local server...
+---

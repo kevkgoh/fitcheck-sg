@@ -1,0 +1,6 @@
+{
+  "debugPortAddress": "127.0.0.1:51627",
+  "defaultEntrypointService": "assets:rpc-proxy:fitcheck-sg",
+  "userWorkerService": "core:user:fitcheck-sg",
+  "instanceId": "7a832601-e13a-4355-91b7-57e2f0d6dcc1"
+}
